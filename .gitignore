@@ -1,0 +1,8 @@
+build/
+build-*/
+CMakeLists.txt.user
+CMakeLists.txt.user.*
+*.pro.user
+*.autosave
+.qtc_clangd/
+.vscode/
